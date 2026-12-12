@@ -1,0 +1,89 @@
+body {
+    margin: 0;
+    padding: 0;
+    overflow: hidden; /* Previne apariția barelor de derulare nedorite */
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+}
+
+#map {
+    width: 100vw;
+    height: 100vh;
+}
+
+/* =========================================================
+   STILIZARE POP-UP INTERACTIV (Balon de dialog modern)
+   ========================================================= */
+.ol-popup {
+    position: absolute;
+    background-color: #ffffff;
+    box-shadow: 0 4px 16px rgba(0, 0, 0, 0.18);
+    padding: 14px 28px 14px 16px;
+    border-radius: 10px;
+    border: 1px solid #e2e8f0;
+    bottom: 14px;
+    left: -50px;
+    min-width: 220px;
+    max-width: 300px;
+    color: #1e293b;
+    font-size: 13.5px;
+    line-height: 1.5;
+}
+
+/* Săgeata (codița) balonului de dialog */
+.ol-popup::after,
+.ol-popup::before {
+    top: 100%;
+    border: solid transparent;
+    content: " ";
+    height: 0;
+    width: 0;
+    position: absolute;
+    pointer-events: none;
+}
+
+.ol-popup::after {
+    border-top-color: #ffffff;
+    border-width: 10px;
+    left: 48px;
+    margin-left: -10px;
+}
+
+.ol-popup::before {
+    border-top-color: #e2e8f0;
+    border-width: 11px;
+    left: 48px;
+    margin-left: -11px;
+}
+
+/* Butonul de închidere (×) */
+.ol-popup-closer {
+    text-decoration: none;
+    position: absolute;
+    top: 8px;
+    right: 10px;
+    color: #94a3b8;
+    font-size: 16px;
+    font-weight: bold;
+    transition: color 0.15s ease;
+}
+
+.ol-popup-closer:hover {
+    color: #e74c3c;
+}
+
+.ol-popup-closer::after {
+    content: "✕";
+}
+
+/* Formatarea conținutului intern al pop-up-ului */
+.popup-title {
+    margin: 0 0 6px 0;
+    padding-bottom: 6px;
+    border-bottom: 1px solid #e2e8f0;
+    font-size: 14.5px;
+    color: #0f172a;
+}
+
+.popup-row {
+    margin: 3px 0;
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hartă Web GIS - OpenLayers</title>
+    
+    <!-- Link-uri CDN pentru OpenLayers (CSS și JS) -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/ol/ol.css">
+    <script src="https://cdn.jsdelivr.net/npm/ol/dist/ol.js"></script>
+    
+    <!-- Legătura către fișierul CSS extern -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Containerul pentru hartă -->
+    <div id="map"></div>
+
+    <!-- NOU: Containerul HTML pentru pop-up-ul interactiv (ol.Overlay) -->
+    <div id="popup" class="ol-popup">
+        <a href="#" id="popup-closer" class="ol-popup-closer" title="Închide"></a>
+        <div id="popup-content"></div>
+    </div>
+
+    <!-- Legătura către fișierul JS extern unde se va scrie logica aplicației -->
+    <script src="main.js"></script>
+    
+</body>
+</html>

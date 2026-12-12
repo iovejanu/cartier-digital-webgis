@@ -1,0 +1,45 @@
+# ==============================================================================
+# .gitignore - Dashboard Urban Web GIS (OpenLayers Static Site)
+# ==============================================================================
+
+# Sisteme de operare (Windows / macOS / Linux)
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# R / RStudio (dacă folderul este deschis ca proiect în RStudio)
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+*.Rproj
+
+# Baze de date locale & arhive temporare (păstrăm doar GeoJSON-urile pentru Web)
+*.sqlite
+*.sqlite3
+*.db
+*.gpkg
+*.zip
+
+# Fișiere de mediu, secrete și credențiale
+.env
+.env.local
+.Renviron
+
+# Node.js / unelte locale de dezvoltare
+node_modules/
+npm-debug.log*
+package-lock.json
+
+# Editori & IDE (VS Code, JetBrains)
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Fișiere temporare QGIS / GIS desktop
+*.qgz~
+*.qgs~
+*.bak
